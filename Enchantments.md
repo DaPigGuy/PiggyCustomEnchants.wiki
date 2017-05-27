@@ -24,5 +24,21 @@
 # Axes
 * Lumberjack: Mines all logs connected to log when broken
 
+# Bows
+* Blaze: Shoots fireballs
+* Bounty Hunter: Collect bounties (items) when hitting enemies.
+* Grappling: Pulls you to location of arrow. If enemy is hit, the enemy will be pulled to you.
+* Headhunter: Increases damage if enemy is shot in the head
+* Healing: Heals target when shot
+* Molotov: Starts fire around target
+* Paralyze: Gives slowness, blindness, and weakness
+* Piercing: Ignores armor when dealing damage
+* Porkified: Shoots pigs
+* Shuffle: Switches position with target
+* Volley: Shoot multiple arrows in a cone
+
 # Damageable
 * Autorepair: Automatically repairs items when moving
+
+# Global
+* Soulbound: Keeps item after death (will remove enchantment)
