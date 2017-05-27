@@ -13,3 +13,16 @@
 * Poison: Poisons enemies
 * Vampire: Heals by part of damage dealt
 * Wither: Gives enemies wither
+
+# Tools
+* Explosive: Cause an explosion when block is broken
+* Smelting: Automatically smelts drops when broken
+* Energizing: Gives haste when block is broken
+* Quickening: Gives speed when block is broken
+* Telepathy: Automatically puts drops in inventory.
+
+# Axes
+* Lumberjack: Mines all logs connected to log when broken
+
+# Damageable
+* Autorepair: Automatically repairs items when moving
