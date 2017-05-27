@@ -71,3 +71,6 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 
 ### Global
 * Soulbound: Keeps item after death (will remove enchantment)
+
+### Compass
+* Radar: Points to nearest player in a 50l (l = level) range. 
