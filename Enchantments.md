@@ -58,6 +58,14 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Selfdestruct: Spawn TNT when you die.
 * Shrink: Decreases size on sneak (Must be wearing full set of Shrink armor)
 
+# Helmet
+* Glowing: Gives night vision
+
+# Boots
+* Gears: Gives speed
+* Springs: Gives jump boost
+* Stomp: Deal part of fall damage to enemy when taking fall damage
+
 # Damageable
 * Autorepair: Automatically repairs items when moving
 
