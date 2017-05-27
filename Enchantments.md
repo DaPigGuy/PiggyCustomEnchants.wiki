@@ -14,17 +14,17 @@
 * Vampire: Heals by part of damage dealt
 * Wither: Gives enemies wither
 
-# Tools
+### Tools
 * Explosive: Cause an explosion when block is broken
 * Smelting: Automatically smelts drops when broken
 * Energizing: Gives haste when block is broken
 * Quickening: Gives speed when block is broken
 * Telepathy: Automatically puts drops in inventory.
 
-# Axes
+### Axes
 * Lumberjack: Mines all logs connected to log when broken
 
-# Bows
+### Bows
 * Blaze: Shoots fireballs
 * Bounty Hunter: Collect bounties (items) when hitting enemies.
 * Grappling: Pulls you to location of arrow. If enemy is hit, the enemy will be pulled to you.
@@ -33,14 +33,14 @@
 * Molotov: Starts fire around target
 * Paralyze: Gives slowness, blindness, and weakness
 * Piercing: Ignores armor when dealing damage
-* Porkified: 
-Level 1: Shoots pigs. Damage: 1.5
-Level 2: Shoots pigs that drop raw pork. Damage: 2
-Level 3: Shoots pigs that drop cooked pork. Damage: 3
+* Porkified: </br>
+Level 1: Shoots pigs. Damage: 1.5 </br>
+Level 2: Shoots pigs that drop raw pork. Damage: 2 </br>
+Level 3: Shoots pigs that drop cooked pork. Damage: 3 </br>
 * Shuffle: Switches position with target
 * Volley: Shoot multiple arrows in a cone
 
-# Armor
+### Armor
 * Berserker: Gives strength on low health
 * Cloaking: Becomes invisible when hit
 * Cursed: Gives wither to enemy when hit
@@ -58,16 +58,16 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Selfdestruct: Spawn TNT when you die.
 * Shrink: Decreases size on sneak (Must be wearing full set of Shrink armor)
 
-# Helmet
+### Helmet
 * Glowing: Gives night vision
 
-# Boots
+### Boots
 * Gears: Gives speed
 * Springs: Gives jump boost
 * Stomp: Deal part of fall damage to enemy when taking fall damage
 
-# Damageable
+### Damageable
 * Autorepair: Automatically repairs items when moving
 
-# Global
+### Global
 * Soulbound: Keeps item after death (will remove enchantment)
