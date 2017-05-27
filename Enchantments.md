@@ -1,4 +1,4 @@
-# Enchantments
+Here's a list of all the enchantments, with a description of what each one does.
 
 ### Weapons
 * Aerial: Increases damage in air
