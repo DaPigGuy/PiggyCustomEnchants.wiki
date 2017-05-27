@@ -33,7 +33,10 @@
 * Molotov: Starts fire around target
 * Paralyze: Gives slowness, blindness, and weakness
 * Piercing: Ignores armor when dealing damage
-* Porkified: Shoots pigs
+* Porkified: 
+Level 1: Shoots pigs. Damage: 1.5
+Level 2: Shoots pigs that drop raw pork. Damage: 2
+Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Shuffle: Switches position with target
 * Volley: Shoot multiple arrows in a cone
 
