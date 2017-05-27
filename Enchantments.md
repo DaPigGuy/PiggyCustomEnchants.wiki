@@ -40,6 +40,24 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Shuffle: Switches position with target
 * Volley: Shoot multiple arrows in a cone
 
+# Armor
+* Berserker: Gives strength on low health
+* Cloaking: Becomes invisible when hit
+* Cursed: Gives wither to enemy when hit
+* Drunk: Gives slowness, mining fatigue, and nausea to enemy when hit
+* Endershift: Gives speed and extra health when low on health
+* Enlighted: Gives regeneration when hit
+* Frozen: Gives slowness to enemy when hit
+* Grow: Increases size on sneak (Must be wearing full set of Grow armor)
+* Hardened: Gives weakness to enemy when hit
+* Molten: Sets enemy on fire when hit
+* Obsidian Shield: Gives fire resistance while worn
+* Poisoned: Poisons enemy when hit
+* Revive: Will revive you when you die. (will remove enchantment)
+* Revulsion: Gives nausea to enemy when hit
+* Selfdestruct: Spawn TNT when you die.
+* Shrink: Decreases size on sneak (Must be wearing full set of Shrink armor)
+
 # Damageable
 * Autorepair: Automatically repairs items when moving
 
