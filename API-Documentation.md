@@ -15,8 +15,8 @@ $ce->addEnchantment($item, $enchants, 3, $player, $sender, $slot, $check) //Ench
 To check if a item has an enchant:
 ```
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$enchantment = $ce->getEnchantment($item, CustomEnchants::PORKIFIED);
+$enchantment = $ce->getEnchantment($item, CustomEnchants::PORKIFIED); //$item is the item
 if($enchantment !== null){
-//Do whatever
+     //Do whatever
 }
 ```
