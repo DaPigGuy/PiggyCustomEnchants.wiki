@@ -11,3 +11,12 @@ $item = $player->getInventory->getItem($slot); //$player as in the player and $s
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
 $ce->addEnchantment($item, $enchants, 3, $player, $sender, $slot, $check) //Enchants can be an array of enchantment names or just a string. If you don't have a sender, you can replace it with null. You don't need to add $check but if you want to override checks, you can set it to false.
 ```
+
+To check if a item has an enchant:
+```
+$ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
+$enchantment = $ce->getEnchantment($item, CustomEnchants::PORKIFIED);
+if($enchantment !== null){
+//Do whatever
+}
+```
