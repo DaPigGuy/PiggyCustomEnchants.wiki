@@ -20,15 +20,6 @@ $item = $ce->addEnchantment($item, $enchants, 3, $player, $sender, null, $check,
 $player->getInventory()->addItem($item);
 ```
 
-To check if a item has an enchant:
-```php
-$ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$enchantment = $ce->getEnchantment($item, CustomEnchants::PORKIFIED); //$item is the item
-if($enchantment !== null){
-    //Do whatever
-}
-```
-
 To remove a custom enchant for an item in a certain slot:
 ```php
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
@@ -39,4 +30,13 @@ To get an item with a custom enchant removed:
 ```php
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
 $item = $ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $player, $slot, false);
+```
+
+To check if a item has an enchant:
+```php
+$ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
+$enchantment = $ce->getEnchantment($item, CustomEnchants::PORKIFIED); //$item is the item
+if($enchantment !== null){
+    //Do whatever
+}
 ```
