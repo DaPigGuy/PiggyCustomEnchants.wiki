@@ -57,6 +57,7 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Revulsion: Gives nausea to enemy when hit
 * Selfdestruct: Spawn TNT when you die.
 * Shrink: Decreases size on sneak (Must be wearing full set of Shrink armor)
+* Cactus: Poke people around you
 
 ### Helmet
 * Glowing: Gives night vision
