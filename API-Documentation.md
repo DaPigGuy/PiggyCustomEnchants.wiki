@@ -12,11 +12,12 @@ $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
 $ce->addEnchantment($item, $enchants, 3, $player, $sender, $slot, $check) //Enchants can be an array of enchantment names or just a string. If you don't have a sender, you can replace it with null. You don't need to add $check but if you want to override checks, you can set it to false.
 ```
 
-To add a custom enchantment to an item (function returns item):
+To add a an item with custom enchants
 ```php
 $item = Item::get(Item::BOW);
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->addEnchantment($item, $enchants, 3, $player, $sender, null, $check, false) //Enchants can be an array of enchantment names or just a string. If you don't have a sender, you can replace it with null. You don't need to add $check but if you want to override checks, you can set it to false.
+$item = $ce->addEnchantment($item, $enchants, 3, $player, $sender, null, $check, false) //Enchants can be an array of enchantment names or just a string. If you don't have a sender, you can replace it with null. You don't need to add $check but if you want to override checks, you can set it to false.
+$player->getInventory()->addItem($item);
 ```
 
 To check if a item has an enchant:
