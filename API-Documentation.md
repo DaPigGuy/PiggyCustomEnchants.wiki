@@ -28,3 +28,15 @@ if($enchantment !== null){
     //Do whatever
 }
 ```
+
+To remove a custom enchant for an item in a certain slot:
+```php
+$ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
+$ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $player, $slot);
+```
+
+To get an item with a custom enchant removed:
+```php
+$ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
+$item = $ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $player, $slot, false);
+```
