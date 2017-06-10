@@ -1,22 +1,24 @@
-To add a custom enchantment to the item player is holding:
+To add a custom enchantment (Porkified III and Grappling I) to the item player is holding: 
 ```php
-$item = $player->getInventory->getItemInHand(); //$player as in the player
+$item = $player->getInventory->getItemInHand(); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->addEnchantment($item, $enchants, 3, $player, $sender, $slot, $check) //Enchants can be an array of enchantment names or just a string. You don't need to add $sender, $slot, or $check, but if you want to override checks, you can set it to false and you can set $slot and $sender to null.
+$ce->addEnchantment($item, ["Porkified", "Grappling"], [3, 1], $check) //Enchants and level can be arrays or one specific value. Check arguments is not needed unless you would like to override checks (set to true). Enchant names, ids, or classes can be used.
+$player->getInventory()->setItemInHand($item);
 ```
 
-To add a custom enchantment to an item in a certain slot:
+To add a (Porkified III and Grappling I) to an item in a certain slot (slot 50:
 ```php
-$item = $player->getInventory->getItem($slot); //$player as in the player and $slot as in the slot
+$item = $player->getInventory->getItem(0); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->addEnchantment($item, $enchants, 3, $player, $sender, $slot, $check) //Enchants can be an array of enchantment names or just a string. If you don't have a sender, you can replace it with null. You don't need to add $check but if you want to override checks, you can set it to false.
+$ce->addEnchantment($item, ["Porkified", "Grappling"], [3, 1], $check) //Enchants and level can be arrays or one specific value. Check arguments is not needed unless you would like to override checks (set to true). Enchant names, ids, or classes can be used.
+$player->getInventory()->setItem(0, $item);
 ```
 
-To add a an item with custom enchants
+To add an item with custom enchants (Porkified III and Grappling I):
 ```php
 $item = Item::get(Item::BOW);
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$item = $ce->addEnchantment($item, $enchants, 3, $player, $sender, null, $check, false) //Enchants can be an array of enchantment names or just a string. If you don't have a sender, you can replace it with null. You don't need to add $check but if you want to override checks, you can set it to false.
+$ce->addEnchantment($item, ["Porkified", "Grappling"], [3, 1], $check) //Enchants and level can be arrays or one specific value. Check arguments is not needed unless you would like to override checks (set to true). Enchant names, ids, or classes can be used.
 $player->getInventory()->addItem($item);
 ```
 
