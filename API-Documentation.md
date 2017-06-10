@@ -6,7 +6,7 @@ $ce->addEnchantment($item, ["Porkified", "Grappling"], [3, 1], $check) //Enchant
 $player->getInventory()->setItemInHand($item);
 ```
 
-To add a (Porkified III and Grappling I) to an item in a certain slot (slot 50:
+To add a (Porkified III and Grappling I) to an item in a certain slot (slot 0):
 ```php
 $item = $player->getInventory->getItem(0); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
@@ -19,19 +19,23 @@ To add an item with custom enchants (Porkified III and Grappling I):
 $item = Item::get(Item::BOW);
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
 $ce->addEnchantment($item, ["Porkified", "Grappling"], [3, 1], $check) //Enchants and level can be arrays or one specific value. Check arguments is not needed unless you would like to override checks (set to true). Enchant names, ids, or classes can be used.
-$player->getInventory()->addItem($item);
+$player->getInventory()->addItem($item); //$player is the player
 ```
 
-To remove a custom enchant for an item in a certain slot:
+To remove a custom enchantment (Porkified) from the item player is holding: 
 ```php
+$item = $player->getInventory()->getItemInHand(); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $player, $slot);
+$ce->removeEnchantment($item, CustomEnchants::PORKIFIED);
+$player->getInventory()->setItemInHand($item);
 ```
 
-To get an item with a custom enchant removed:
+To remove a custom enchant (Porkified) for an item in a certain slot (slot 0):
 ```php
+$item = $player->getInventory()->getItem(0); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$item = $ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $player, $slot, false);
+$ce->removeEnchantment($item, CustomEnchants::PORKIFIED);
+$player->getInventory()->setItem(0, $item);
 ```
 
 To check if a item has an enchant:
