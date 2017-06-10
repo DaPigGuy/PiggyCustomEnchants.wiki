@@ -54,3 +54,9 @@ if($ce->canBeEnchanted($item, CustomEnchants::PORKIFIED, 3)){
     //Can be enchanted
 }
 ```
+
+To register your own enchant:
+```php
+$ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
+$ce->registerEnchantment(600, "Implants", "Helmet", "Move", "Uncommon", 1);
+```
