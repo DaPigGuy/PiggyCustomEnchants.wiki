@@ -6,7 +6,7 @@ $ce->addEnchantment($item, ["Porkified", "Grappling"], [3, 1], $check) //Enchant
 $player->getInventory()->setItemInHand($item);
 ```
 
-To add a (Porkified III and Grappling I) to an item in a certain slot (slot 0):
+To add a custom enchant (Porkified III and Grappling I) to an item in a certain slot (slot 0):
 ```php
 $item = $player->getInventory->getItem(0); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
