@@ -26,7 +26,7 @@ To remove a custom enchantment (Porkified) from the item player is holding:
 ```php
 $item = $player->getInventory()->getItemInHand(); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->removeEnchantment($item, CustomEnchants::PORKIFIED);
+$ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $level); //Level argument is not needed unless you would like to remove an enchant with a certain level
 $player->getInventory()->setItemInHand($item);
 ```
 
@@ -34,7 +34,7 @@ To remove a custom enchant (Porkified) for an item in a certain slot (slot 0):
 ```php
 $item = $player->getInventory()->getItem(0); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->removeEnchantment($item, CustomEnchants::PORKIFIED);
+$ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $level); //Level argument is not needed unless you would like to remove an enchant with a certain level
 $player->getInventory()->setItem(0, $item);
 ```
 
