@@ -39,6 +39,7 @@ Level 2: Shoots pigs that drop raw pork. Damage: 2 <br>
 Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Shuffle: Switches position with target
 * Volley: Shoot multiple arrows in a cone
+* Missile: Spawns tnt on hit
 
 ### Armor
 * Berserker: Gives strength on low health
