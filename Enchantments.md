@@ -65,6 +65,7 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 
 ### Boots
 * Gears: Gives speed
+* Magmawalker: Turns lava into obsidian around you
 * Springs: Gives jump boost
 * Stomp: Deal part of fall damage to enemy when taking fall damage
 * Jetpack: Enable flying (you fly where you look) when you sneak.
