@@ -15,6 +15,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Wither: Gives enemies wither
 
 ### Tools
+* Driller: Breaks a 3 by 3 by 1 + level
 * Explosive: Cause an explosion when block is broken
 * Smelting: Automatically smelts drops when broken
 * Energizing: Gives haste when block is broken
