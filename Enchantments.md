@@ -64,6 +64,9 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 ### Helmet
 * Glowing: Gives night vision
 
+### Chestplates
+* Parachute: Slows your fall (above 3 blocks)
+
 ### Boots
 * Gears: Gives speed
 * Magmawalker: Turns lava into obsidian around you
