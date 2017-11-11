@@ -50,6 +50,7 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Endershift: Gives speed and extra health when low on health
 * Enlighted: Gives regeneration when hit
 * Frozen: Gives slowness to enemy when hit
+* Forcefield: Deflects projectiles and living entities in a 0.75x (x = # of armor pieces) 
 * Grow: Increases size on sneak (Must be wearing full set of Grow armor)
 * Hardened: Gives weakness to enemy when hit
 * Molten: Sets enemy on fire when hit
@@ -63,9 +64,12 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 
 ### Helmet
 * Glowing: Gives night vision
+* Meditation: Replenish health and hunger every 20 seconds (half a hunger bar/heart per level)
 
 ### Chestplates
+* Chicken: Lays egg every 5 minutes, 5l% (l = level) chance of rare drop
 * Parachute: Slows your fall (above 3 blocks)
+* Prowl: Goes invisible when sneaking, gives slowness
 
 ### Boots
 * Gears: Gives speed
