@@ -14,18 +14,6 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Vampire: Heals by part of damage dealt
 * Wither: Gives enemies wither
 
-### Tools
-* Driller: Breaks a 3 by 3 by 1 + level
-* Explosive: Cause an explosion when block is broken
-* Energizing: Gives haste when block is broken
-* Haste: Gives haste when held
-* Quickening: Gives speed when block is broken
-* Smelting: Automatically smelts drops when broken
-* Telepathy: Automatically puts drops in inventory.
-
-### Axes
-* Lumberjack: Mines all logs connected to log when broken
-
 ### Bows
 * Blaze: Shoots fireballs
 * Bounty Hunter: Collect bounties (items) when hitting enemies.
@@ -42,6 +30,18 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Shuffle: Switches position with target
 * Volley: Shoot multiple arrows in a cone
 * Missile: Spawns tnt on hit
+
+### Tools
+* Driller: Breaks a 3 by 3 by 1 + level
+* Explosive: Cause an explosion when block is broken
+* Energizing: Gives haste when block is broken
+* Haste: Gives haste when held
+* Quickening: Gives speed when block is broken
+* Smelting: Automatically smelts drops when broken
+* Telepathy: Automatically puts drops in inventory.
+
+### Axes
+* Lumberjack: Mines all logs connected to log when broken
 
 ### Armor
 * Berserker: Gives strength on low health
@@ -80,11 +80,11 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Stomp: Deal part of fall damage to enemy when taking fall damage
 * Jetpack: Enable flying (you fly where you look) when you sneak.
 
-### Damageable
-* Autorepair: Automatically repairs items when moving
-
 ### Global
 * Soulbound: Keeps item after death (will remove enchantment)
+
+### Damageable
+* Autorepair: Automatically repairs items when moving
 
 ### Compass
 * Radar: Points to nearest player in a 50l (l = level) range. 
