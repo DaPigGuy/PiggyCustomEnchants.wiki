@@ -24,9 +24,9 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Paralyze: Gives slowness, blindness, and weakness
 * Piercing: Ignores armor when dealing damage
 * Porkified: <br>
-Level 1: Shoots pigs. Damage: 1.5 <br>
-Level 2: Shoots pigs that drop raw pork. Damage: 2 <br>
-Level 3: Shoots pigs that drop cooked pork. Damage: 3
+  * Level 1: Shoots pigs. Damage: 1.5 <br>
+  * Level 2: Shoots pigs that drop raw pork. Damage: 2 <br>
+  * Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Shuffle: Switches position with target
 * Volley: Shoot multiple arrows in a cone
 * Missile: Spawns tnt on hit
