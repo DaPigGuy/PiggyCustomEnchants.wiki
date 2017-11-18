@@ -17,9 +17,10 @@ Here's a list of all the enchantments, with a description of what each one does.
 ### Tools
 * Driller: Breaks a 3 by 3 by 1 + level
 * Explosive: Cause an explosion when block is broken
-* Smelting: Automatically smelts drops when broken
 * Energizing: Gives haste when block is broken
+* Haste: Gives haste when held
 * Quickening: Gives speed when block is broken
+* Smelting: Automatically smelts drops when broken
 * Telepathy: Automatically puts drops in inventory.
 
 ### Axes
@@ -64,6 +65,7 @@ Level 3: Shoots pigs that drop cooked pork. Damage: 3
 
 ### Helmet
 * Glowing: Gives night vision
+* Implants: Replenishes hunger and air
 * Meditation: Replenish health and hunger every 20 seconds (half a hunger bar/heart per level)
 
 ### Chestplates
