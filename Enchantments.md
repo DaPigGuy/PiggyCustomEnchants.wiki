@@ -44,6 +44,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Lumberjack: Mines all logs connected to log when broken
 
 ### Armor
+* Anti-Knockback: Reduces knockback by 25% per armor piece
 * Berserker: Gives strength on low health
 * Cloaking: Becomes invisible when hit
 * Cursed: Gives wither to enemy when hit
@@ -76,10 +77,10 @@ Here's a list of all the enchantments, with a description of what each one does.
 
 ### Boots
 * Gears: Gives speed
+* Jetpack: Enable flying (you fly where you look) when you sneak.
 * Magmawalker: Turns lava into obsidian around you
 * Springs: Gives jump boost
 * Stomp: Deal part of fall damage to enemy when taking fall damage
-* Jetpack: Enable flying (you fly where you look) when you sneak.
 
 ### Global
 * Soulbound: Keeps item after death (will remove enchantment)
