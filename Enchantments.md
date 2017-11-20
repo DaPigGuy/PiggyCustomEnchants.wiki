@@ -72,6 +72,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Chicken: Lays egg every 5 minutes, 5l% (l = level) chance of rare drop
 * Parachute: Slows your fall (above 3 blocks)
 * Prowl: Goes invisible when sneaking, gives slowness
+* Spider: Climb walls
 
 ### Boots
 * Gears: Gives speed
