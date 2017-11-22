@@ -46,23 +46,24 @@ Here's a list of all the enchantments, with a description of what each one does.
 ### Armor
 * Anti-Knockback: Reduces knockback by 25% per armor piece
 * Berserker: Gives strength on low health
+* Cactus: Poke people around you
 * Cloaking: Becomes invisible when hit
 * Cursed: Gives wither to enemy when hit
 * Drunk: Gives slowness, mining fatigue, and nausea to enemy when hit
 * Endershift: Gives speed and extra health when low on health
 * Enlighted: Gives regeneration when hit
-* Frozen: Gives slowness to enemy when hit
 * Forcefield: Deflects projectiles and living entities in a 0.75x (x = # of armor pieces) 
+* Frozen: Gives slowness to enemy when hit
 * Grow: Increases size on sneak (Must be wearing full set of Grow armor)
 * Hardened: Gives weakness to enemy when hit
 * Molten: Sets enemy on fire when hit
 * Obsidian Shield: Gives fire resistance while worn
+* Overload: Gives 1 extra heart per level per armor piece
 * Poisoned: Poisons enemy when hit
 * Revive: Will revive you when you die. (will remove enchantment)
 * Revulsion: Gives nausea to enemy when hit
 * Selfdestruct: Spawn TNT when you die.
 * Shrink: Decreases size on sneak (Must be wearing full set of Shrink armor)
-* Cactus: Poke people around you
 
 ### Helmet
 * Glowing: Gives night vision
