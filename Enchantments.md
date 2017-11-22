@@ -20,6 +20,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Grappling: Pulls you to location of arrow. If enemy is hit, the enemy will be pulled to you.
 * Headhunter: Increases damage if enemy is shot in the head
 * Healing: Heals target when shot
+* Missile: Spawns tnt on hit
 * Molotov: Starts fire around target
 * Paralyze: Gives slowness, blindness, and weakness
 * Piercing: Ignores armor when dealing damage
@@ -29,7 +30,6 @@ Here's a list of all the enchantments, with a description of what each one does.
   * Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Shuffle: Switches position with target
 * Volley: Shoot multiple arrows in a cone
-* Missile: Spawns tnt on hit
 
 ### Tools
 * Driller: Breaks a 3 by 3 by 1 + level
