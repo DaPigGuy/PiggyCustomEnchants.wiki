@@ -76,6 +76,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 
 ### Chestplates
 * Chicken: Lays egg every 5 minutes, 5l% (l = level) chance of rare drop
+* Enraged: Strength per level
 * Parachute: Slows your fall (above 3 blocks)
 * Prowl: Goes invisible when sneaking, gives slowness
 * Spider: Climb walls
