@@ -44,6 +44,9 @@ Here's a list of all the enchantments, with a description of what each one does.
 ### Axes
 * Lumberjack: Mines all logs connected to log when broken
 
+### Hoes
+* Fertilizer: Creates farmland in a 1 + level radius around the block
+
 ### Armor
 * Anti-Knockback: Reduces knockback by 25% per armor piece
 * Berserker: Gives strength on low health
