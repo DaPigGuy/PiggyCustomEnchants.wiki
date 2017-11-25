@@ -46,7 +46,8 @@ Here's a list of all the enchantments, with a description of what each one does.
 
 ### Hoes
 * Farmer: Automatically regrows crops when harvested
-* Fertilizer: Creates farmland in a 1 + level radius around the block
+* Fertilizer: Creates farmland in a level radius around the block
+* Harvest: Harvest crops in a level radius around the block
 
 ### Armor
 * Anti-Knockback: Reduces knockback by 25% per armor piece
