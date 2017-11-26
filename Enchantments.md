@@ -51,6 +51,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 
 ### Armor
 * Anti-Knockback: Reduces knockback by 25% per armor piece
+* Armored: Decreases sword damage by 20l% 
 * Berserker: Gives strength on low health
 * Cactus: Poke people around you
 * Cloaking: Becomes invisible when hit
@@ -62,6 +63,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Frozen: Gives slowness to enemy when hit
 * Grow: Increases size on sneak (Must be wearing full set of Grow armor)
 * Hardened: Gives weakness to enemy when hit
+* Heavy: Decreases damage from axes by 20l%
 * Molten: Sets enemy on fire when hit
 * Obsidian Shield: Gives fire resistance while worn
 * Overload: Gives 1 extra heart per level per armor piece
@@ -70,6 +72,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Revulsion: Gives nausea to enemy when hit
 * Selfdestruct: Spawn TNT when you die.
 * Shrink: Decreases size on sneak (Must be wearing full set of Shrink armor)
+* Tank: Decreases damage from bows by 20l%
 
 ### Helmet
 * Glowing: Gives night vision
