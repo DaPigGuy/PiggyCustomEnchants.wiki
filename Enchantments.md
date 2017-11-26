@@ -40,6 +40,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Quickening: Gives speed when block is broken
 * Smelting: Automatically smelts drops when broken
 * Telepathy: Automatically puts drops in inventory.
+* Oxygenate: Breathe underwater when held
 
 ### Axes
 * Lumberjack: Mines all logs connected to log when broken
