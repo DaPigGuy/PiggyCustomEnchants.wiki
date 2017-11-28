@@ -86,6 +86,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Parachute: Slows your fall (above 3 blocks)
 * Prowl: Goes invisible when sneaking, gives slowness
 * Spider: Climb walls
+* Vacuum: Suck up items in a 3l radius
 
 ### Boots
 * Gears: Gives speed
