@@ -7,7 +7,8 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Charge: Increases damage when sprinting
 * Cripple: Gives enemies nausea and slowness
 * Deathbringer: Increases damage
-* Disarming: Disarms enemy
+* Disarming: 10l% chance to disarm enemy
+* Disarmor: 10l% chance to disarmor enemy
 * Gooey: Flings enemy into the air
 * Hallucination: 5l% (l = level) chance of trapping enemies in a fake prison
 * Lifesteal: Heals when damaging enemies
