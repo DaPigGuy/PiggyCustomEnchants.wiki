@@ -2,6 +2,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 
 ### Weapons
 * Aerial: Increases damage in air
+* Backstab: When hitting from behind, you deal more damage.
 * Blind: Gives enemies blindness
 * Blessed: 15l% (l = level) chance to remove bad effects
 * Charge: Increases damage when sprinting
