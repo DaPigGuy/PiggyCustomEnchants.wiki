@@ -39,10 +39,10 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Energizing: Gives haste when block is broken
 * Explosive: Cause an explosion when block is broken
 * Haste: Gives haste when held
+* Oxygenate: Breathe underwater when held
 * Quickening: Gives speed when block is broken
 * Smelting: Automatically smelts drops when broken
 * Telepathy: Automatically puts drops in inventory.
-* Oxygenate: Breathe underwater when held
 
 ### Axes
 * Lumberjack: Mines all logs connected to log when broken
