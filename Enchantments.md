@@ -39,6 +39,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Energizing: Gives haste when block is broken
 * Explosive: Cause an explosion when block is broken
 * Haste: Gives haste when held
+* Jackpot: 10l% chance to increase the ore tier
 * Oxygenate: Breathe underwater when held
 * Quickening: Gives speed when block is broken
 * Smelting: Automatically smelts drops when broken
