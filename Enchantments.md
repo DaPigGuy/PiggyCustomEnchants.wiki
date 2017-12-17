@@ -13,6 +13,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Gooey: Flings enemy into the air
 * Hallucination: 5l% (l = level) chance of trapping enemies in a fake prison
 * Lifesteal: Heals when damaging enemies
+* Lightning: 10l% chance to strike enemies with lightning
 * Poison: Poisons enemies
 * Vampire: Heals by part of damage dealt
 * Wither: Gives enemies wither
