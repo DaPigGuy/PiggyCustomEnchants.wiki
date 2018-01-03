@@ -76,6 +76,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Revive: Will revive you when you die. (will remove enchantment)
 * Revulsion: Gives nausea to enemy when hit
 * Selfdestruct: Spawn TNT when you die.
+* Shielded: Gives resistance per level per piece of armor
 * Shrink: Decreases size on sneak (Must be wearing full set of Shrink armor)
 * Tank: Decreases damage from bows by 20l%
 
