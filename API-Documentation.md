@@ -49,7 +49,7 @@ if($enchantment !== null){
 To check if you can enchant the item:
 ```php
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-if($ce->canBeEnchanted($item, CustomEnchants::PORKIFIED, 3)){
+if($ce->canBeEnchanted($item, CustomEnchantsIds::PORKIFIED, 3)){
     //Can be enchanted
 }
 ```
