@@ -26,7 +26,7 @@ To remove a custom enchantment (Porkified) from the item player is holding:
 ```php
 $item = $player->getInventory()->getItemInHand(); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $level); //Level argument is not needed unless you would like to remove an enchant with a certain level
+$ce->removeEnchantment($item, CustomEnchantsIds::PORKIFIED, $level); //Level argument is not needed unless you would like to remove an enchant with a certain level
 $player->getInventory()->setItemInHand($item);
 ```
 
@@ -34,14 +34,13 @@ To remove a custom enchant (Porkified) for an item in a certain slot (slot 0):
 ```php
 $item = $player->getInventory()->getItem(0); //$player is the player
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->removeEnchantment($item, CustomEnchants::PORKIFIED, $level); //Level argument is not needed unless you would like to remove an enchant with a certain level
+$ce->removeEnchantment($item, CustomEnchantsIds::PORKIFIED, $level); //Level argument is not needed unless you would like to remove an enchant with a certain level
 $player->getInventory()->setItem(0, $item);
 ```
 
 To check if a item has an enchant:
 ```php
-$ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$enchantment = $ce->getEnchantment($item, CustomEnchants::PORKIFIED); //$item is the item
+$enchantment = $item->getEnchantment(CustomEnchantsIds::PORKIFIED); //$item is the item
 if($enchantment !== null){
     //Item has enchantment
 }
@@ -58,5 +57,11 @@ if($ce->canBeEnchanted($item, CustomEnchants::PORKIFIED, 3)){
 To register your own enchant:
 ```php
 $ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
-$ce->registerEnchantment(600, "Implants", "Helmet", "Move", "Uncommon", 1);
+$ce->registerEnchantment(302, "Fireworks", "Bow", "Projectile_Hit", "Uncommon", 1, "Launches fireworks on hit");
+```
+
+To unregister an enchant:
+```php
+$ce = $this->getServer()->getPluginManager()->getPlugin("PiggyCustomEnchants");
+$ce->unregisterEnchantment(302);
 ```
