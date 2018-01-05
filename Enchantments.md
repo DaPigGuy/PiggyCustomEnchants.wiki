@@ -34,6 +34,7 @@ Here's a list of all the enchantments, with a description of what each one does.
   * Level 3: Shoots pigs that drop cooked pork. Damage: 3
 * Shuffle: Switches position with target
 * Volley: Shoot multiple arrows in a cone
+* Wither Skull: Shoots Wither Skull
 
 ### Tools
 * Driller: Breaks a 3 by 3 by 1 + level
