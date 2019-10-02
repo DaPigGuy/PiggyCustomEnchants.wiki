@@ -6,7 +6,7 @@ Here's a list of all the enchantments, with a description of what each one does.
 * Blind: Gives enemies blindness
 * Blessed: 15l% (l = level) chance to remove bad effects
 * Charge: Increases damage when sprinting
-* Crippling Strike: Gives enemies nausea and slowness
+* Cripple/Crippling Strike: Gives enemies nausea and slowness
 * Deathbringer: Increases damage
 * Disarming: 10l% chance to disarm enemy
 * Disarmor: 10l% chance to disarmor enemy
